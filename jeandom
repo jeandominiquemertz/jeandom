@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jean-Dominique Mertz</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 80px 20px 40px;
+    }
+
+    h1 {
+      font-size: 3em;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: 300;
+      color: #aaa;
+      margin-top: 0;
+    }
+
+    section {
+      max-width: 700px;
+      margin: 50px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #888;
+    }
+
+    button {
+      background: #fff;
+      color: #000;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 50px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 30px;
+    }
+
+    button:hover {
+      background: #ff0;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 30px;
+      border-top: 1px solid #222;
+      color: #666;
+      font-size: 0.9em;
+    }
+
+    .joke {
+      font-size: 1.2em;
+      margin-top: 20px;
+      color: #ccc;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section, footer, header {
+      animation: fadeIn 1.2s ease forwards;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jean-Dominique Mertz</h1>
+    <h2>L’homme, la légende, le mystère... et un peu la blague.</h2>
+  </header>
+
+  <section>
+    <p>Bienvenue sur le site officiel (ou officieux, personne ne sait vraiment) de Jean-Dominique Mertz.</p>
+    <p class="quote">« Un jour, j’ai voulu être sérieux. Ça n’a pas marché. » – J.D.M.</p>
+
+    <p>Découvrez l’univers de Jean-Dominique Mertz : entre philosophie de comptoir, humour surréaliste et sens aigu du n’importe quoi.</p>
+
+    <div class="joke" id="joke">Clique pour révéler une vérité universelle.</div>
+
+    <button onclick="showJoke()">Révélation mystique</button>
+  </section>
+
+  <footer>
+    © 2025 Jean-Dominique Mertz — Le sérieux, c’est surfait.
+  </footer>
+
+  <script>
+    const jokes = [
+      "Jean-Dominique Mertz ne dort pas. Il contemple l’obscurité.",
+      "Les légendes disent qu’il a inventé le concept du lundi matin.",
+      "Il parle couramment le silence.",
+      "Une fois, il a perdu contre une chaise. Depuis, il se méfie des meubles.",
+      "Il n’a pas de citations célèbres, juste des approximations inspirées."
+    ];
+
+    function showJoke() {
+      const jokeEl = document.getElementById('joke');
+      const random = Math.floor(Math.random() * jokes.length);
+      jokeEl.textContent = jokes[random];
+    }
+  </script>
+</body>
+</html>
